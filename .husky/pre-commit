@@ -1,0 +1,7 @@
+#!/bin/sh
+
+echo " ... Running Pre-commit checks with lint-staged..."
+npx lint-staged || {
+  echo " ❌ Commit failed due to lint/format errors. "
+  exit 1
+}
